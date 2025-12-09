@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solución: Hero con Overlay Mejorado</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome para iconos adicionales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar añadido -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">ModernWeb</span>
+                <span class="logo-dot">.</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <!-- Overlay con gradiente mejorado -->
+        <div class="hero-overlay"></div>
+        
+        <!-- Partículas decorativas -->
+        <div class="particles" id="particles-js"></div>
+        
+        <!-- Redes sociales posicionadas -->
+        <div class="social-links">
+            <a href="#" aria-label="Facebook" class="social-link">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" aria-label="Twitter" class="social-link">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-link">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="social-link">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" aria-label="YouTube" class="social-link">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+        
+        <!-- Contenido centrado con más elementos -->
+        <div class="hero-content">
+            <span class="hero-badge">
+                <i class="fas fa-star"></i> Premium Design
+            </span>
+            <h1 class="hero-title">
+                <span class="title-line">Diseño Web</span>
+                <span class="title-line highlight">Moderno & Profesional</span>
+            </h1>
+            <p class="hero-subtitle">Creamos experiencias digitales increíbles que cautivan y convierten</p>
+            
+            <!-- Barra de búsqueda añadida -->
+            <div class="search-bar">
+                <input type="text" placeholder="¿Qué tipo de sitio web necesitas?" class="search-input">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i> Buscar
+                </button>
+            </div>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Comenzar Ahora
+                </button>
+                <button class="btn btn-secondary">
+                    <i class="fas fa-play-circle"></i> Ver Demo
+                </button>
+                <button class="btn btn-outline">
+                    <i class="fas fa-phone-alt"></i> Contactar
+                </button>
+            </div>
+            
+            <!-- Stats mejoradas -->
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>500+</h3>
+                        <p>Proyectos Completados</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>100+</h3>
+                        <p>Clientes Satisfechos</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>15</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trust badges -->
+            <div class="trust-badges">
+                <span class="trust-item">
+                    <i class="fas fa-shield-alt"></i> Garantía 100%
+                </span>
+                <span class="trust-item">
+                    <i class="fas fa-clock"></i> Soporte 24/7
+                </span>
+                <span class="trust-item">
+                    <i class="fas fa-certificate"></i> Certificado SSL
+                </span>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator mejorado -->
+        <div class="scroll-indicator" id="scrollIndicator">
+            <div class="scroll-text">
+                <span>Explorar más</span>
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Forma decorativa -->
+        <div class="hero-shape"></div>
+    </section>
+
+    <!-- Sección de características mejorada -->
+    <section class="content-section" id="servicios">
+        <div class="content-container">
+            <div class="section-header">
+                <span class="section-subtitle">Nuestros Servicios</span>
+                <h2 class="section-title">Características Principales</h2>
+                <p class="section-description">Ofrecemos soluciones completas para tu presencia digital</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Diseño Creativo</h3>
+                    <p>Interfaces únicas y atractivas que destacan tu marca y mejoran la experiencia del usuario.</p>
+                    <a href="#" class="feature-link">
+                        Saber más <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Alto Rendimiento</h3>
+                    <p>Optimización para velocidad y eficiencia máximas, garantizando el mejor SEO y UX.</p>
+                    <a href="#" class="feature-link">
+                        Saber más <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>100% Responsive</h3>
+                    <p>Perfecta adaptación a todos los dispositivos, desde móviles hasta escritorios.</p>
+                    <a href="#" class="feature-link">
+                        Saber más <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>Tiendas online optimizadas para conversión con pasarelas de pago seguras.</p>
+                    <a href="#" class="feature-link">
+                        Saber más <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>SEO & Marketing</h3>
+                    <p>Posicionamiento en buscadores y estrategias de marketing digital integradas.</p>
+                    <a href="#" class="feature-link">
+                        Saber más <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte Continuo</h3>
+                    <p>Mantenimiento, actualizaciones y soporte técnico permanente para tu sitio web.</p>
+                    <a href="#" class="feature-link">
+                        Saber más <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva sección de testimonios -->
+    <section class="testimonials-section">
+        <div class="content-container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonios</span>
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"El equipo transformó completamente nuestra presencia online. Increíble trabajo profesional."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Cliente">
+                        <div>
+                            <h4>Carlos Rodríguez</h4>
+                            <span>CEO, TechSolutions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Excelente servicio post-venta y resultados superiores a lo esperado. Altamente recomendados."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Cliente">
+                        <div>
+                            <h4>Ana Martínez</h4>
+                            <span>Directora, FashionStyle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="content-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ModernWeb</h3>
+                    <p>Creando experiencias digitales excepcionales desde 2008.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces rápidos</h4>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                    <p><i class="fas fa-envelope"></i> info@modernweb.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ModernWeb. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat en WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
